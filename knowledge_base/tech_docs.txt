@@ -1,0 +1,237 @@
+## Document ID: INFY-TECH-GUIDE-006
+
+**Category:** Software Engineering and Technical Support  
+**Document type:** Synthetic technical training material  
+**Source status:** Generic technical guidance, not an official Infosys technical standard
+
+### 1. Purpose
+
+This document provides general troubleshooting guidance for software developers, application support engineers, and technical teams.
+
+It is suitable for testing RAG retrieval of technical concepts and troubleshooting procedures.
+
+### 2. Initial Troubleshooting Checklist
+
+When a technical issue is reported:
+
+1. Identify the affected application or service.
+2. Determine the affected environment.
+3. Record the approximate time the problem began.
+4. Check whether the issue affects all users or a subset.
+5. Review recent code deployments and configuration changes.
+6. Check logs, metrics, and distributed traces.
+7. Review dependency health.
+8. Compare current behavior with normal operating conditions.
+9. Follow the approved incident-management process.
+10. Record findings and actions taken.
+
+Avoid placing credentials, access tokens, or sensitive customer information in support tickets.
+
+### 3. Common HTTP Status Codes
+
+**HTTP 200 — OK**
+
+The request completed successfully.
+
+**HTTP 400 — Bad Request**
+
+The server cannot process the request because the request is invalid or malformed.
+
+**HTTP 401 — Unauthorized**
+
+Authentication is missing, invalid, or unsuccessful.
+
+**HTTP 403 — Forbidden**
+
+The request is understood, but access is not permitted.
+
+**HTTP 404 — Not Found**
+
+The requested resource or route could not be found.
+
+**HTTP 408 — Request Timeout**
+
+The request was not completed within the expected time.
+
+**HTTP 429 — Too Many Requests**
+
+The caller exceeded an applicable rate limit.
+
+**HTTP 500 — Internal Server Error**
+
+The server encountered an unexpected condition.
+
+**HTTP 502 — Bad Gateway**
+
+A gateway or proxy received an invalid response from an upstream server.
+
+**HTTP 503 — Service Unavailable**
+
+The service is temporarily unable to handle the request.
+
+**HTTP 504 — Gateway Timeout**
+
+A gateway or proxy did not receive a timely response from an upstream service.
+
+Status codes are diagnostic clues. They do not establish the root cause on their own.
+
+### 4. Troubleshooting HTTP 401
+
+Possible causes include:
+- Missing authentication credentials.
+- Expired access token.
+- Invalid token signature.
+- Incorrect authentication configuration.
+- Incorrect token issuer or audience.
+- Clock synchronization problems.
+
+Recommended investigation:
+1. Verify that the expected authentication mechanism is being used.
+2. Check token expiry and relevant configuration through approved tools.
+3. Review sanitized authentication logs.
+4. Confirm whether a recent configuration change occurred.
+5. Never expose actual production tokens in logs, tickets, or chat.
+
+### 5. Troubleshooting HTTP 403
+
+Possible causes include:
+- Insufficient permissions.
+- Incorrect role assignment.
+- Access-control policy restrictions.
+- Resource-level authorization failure.
+- Recent permission changes.
+
+Recommended investigation:
+1. Verify the user's authorized role.
+2. Check resource permissions.
+3. Review relevant access-control logs.
+4. Confirm the target environment.
+5. Follow the authorized access-request procedure.
+
+Do not bypass security controls to resolve a permissions issue.
+
+### 6. Troubleshooting HTTP 429
+
+Possible causes include:
+- Exceeding a request-rate limit.
+- Sudden traffic increases.
+- Excessive retries.
+- Incorrect client retry behavior.
+
+Recommended investigation:
+1. Check request-rate metrics.
+2. Review rate-limit responses.
+3. Inspect retry behavior.
+4. Use appropriate backoff and jitter where applicable.
+5. Coordinate any required limit changes with the service owner.
+
+### 7. Troubleshooting HTTP 500
+
+Possible causes include:
+- Unhandled exceptions.
+- Database failures.
+- Dependency failures.
+- Invalid application state.
+- Configuration problems.
+- Resource exhaustion.
+
+Recommended investigation:
+1. Identify the affected endpoint.
+2. Collect request IDs and timestamps.
+3. Review application logs.
+4. Inspect relevant traces.
+5. Check database and dependency health.
+6. Compare errors with recent deployments.
+7. Follow the approved mitigation and rollback process.
+
+### 8. Troubleshooting High Latency
+
+Useful metrics include:
+- Average response time.
+- p50 latency.
+- p95 latency.
+- p99 latency.
+- Request throughput.
+- Error rate.
+- CPU utilization.
+- Memory utilization.
+- Database query latency.
+- Queue depth.
+- Connection-pool utilization.
+
+Compare these metrics with a normal baseline and correlate changes with the incident timeline.
+
+### 9. Example Troubleshooting Scenario
+
+**Problem:** An API intermittently returns HTTP 500.
+
+**Initial evidence:**
+- Error rate has increased.
+- Some requests succeed while others fail.
+- The service was recently updated.
+
+**Possible explanations:**
+- A software defect.
+- A database connection issue.
+- A downstream dependency failure.
+- An invalid configuration.
+- Resource exhaustion.
+
+**Recommended next steps:**
+1. Identify failed requests using timestamps and request IDs.
+2. Compare successful and failed request traces.
+3. Check database connection metrics.
+4. Review the deployment changes.
+5. Test the leading hypothesis.
+6. Apply an approved mitigation if necessary.
+7. Document the root cause and follow-up actions.
+
+Do not assume that the recent deployment caused the issue without supporting evidence.
+
+### 10. Safe Change Management
+
+Before making a production change:
+- Define the problem and hypothesis.
+- Evaluate the potential impact.
+- Obtain the required approval.
+- Prepare a rollback plan.
+- Test the change in an appropriate environment.
+- Use the approved deployment procedure.
+- Monitor the service after implementation.
+- Document the result.
+
+### 11. Frequently Asked Questions
+
+**Q1. What does HTTP 504 mean?**
+
+A: A gateway or proxy did not receive a timely response from an upstream server.
+
+**Q2. What is the difference between HTTP 401 and 403?**
+
+A: HTTP 401 indicates an authentication problem, while HTTP 403 indicates that access is not permitted.
+
+**Q3. What does HTTP 429 indicate?**
+
+A: The caller has exceeded an applicable request-rate limit.
+
+**Q4. How should an engineer investigate HTTP 500 errors?**
+
+A: Review logs, traces, dependency health, resource metrics, and recent changes to identify the underlying cause.
+
+**Q5. What is p95 latency?**
+
+A: The 95th percentile latency is the response time at or below which 95% of measured requests completed during the observation period.
+
+**Q6. Why are request IDs useful?**
+
+A: They help correlate logs and traces associated with a particular request.
+
+### 12. RAG Testing Questions
+
+- What does HTTP 401 mean?
+- How does HTTP 403 differ from HTTP 401?
+- What causes HTTP 429?
+- What is the meaning of HTTP 504?
+- Which metrics are useful for investigating high latency?
+- How should an engineer investigate an intermittent HTTP 500 error?
+- Why should production changes have rollback plans?

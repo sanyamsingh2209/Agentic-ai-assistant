@@ -1,0 +1,148 @@
+## Document ID: INFY-TRAVEL-SAMPLE-007
+
+**Category:** Business Travel and Expense Reimbursement  
+**Document type:** Synthetic policy example  
+**Source status:** NOT AN OFFICIAL INFOSYS TRAVEL POLICY
+
+### 1. Purpose
+
+This document provides an example of how corporate travel and expense procedures can be represented in a RAG system.
+
+Actual travel allowances, approval requirements, reimbursement limits, and deadlines must be verified using the applicable current official policy.
+
+### 2. Travel Approval
+
+A typical business travel process may involve:
+
+1. Identifying the business purpose of the trip.
+2. Confirming the destination and travel dates.
+3. Obtaining approval where required.
+4. Booking through an authorized booking channel.
+5. Reviewing applicable travel and safety requirements.
+6. Retaining booking confirmations and invoices.
+
+Employees should follow the actual approval procedure before committing to travel expenses.
+
+### 3. Common Travel Expense Categories
+
+Depending on the applicable policy, business travel expenses may include:
+
+- Airfare.
+- Rail tickets.
+- Approved ground transportation.
+- Hotel accommodation.
+- Local transportation.
+- Business-related meals.
+- Visa or travel-document fees.
+- Other authorized business expenses.
+
+Not every category is necessarily reimbursable.
+
+### 4. Expense Report Information
+
+An expense report may require:
+
+- Employee identification through the authorized system.
+- Travel dates.
+- Destination.
+- Business purpose.
+- Project or cost center.
+- Transaction date.
+- Expense category.
+- Transaction amount.
+- Currency.
+- Itemized receipt.
+- Approval reference, where required.
+- Explanation for exceptions or missing documentation.
+
+### 5. Expense Claim Procedure
+
+A generic expense claim workflow is:
+
+1. Collect receipts and invoices.
+2. Organize expenses by transaction date.
+3. Select the appropriate expense category.
+4. Enter accurate amounts and currencies.
+5. Provide the business purpose.
+6. Attach required supporting documentation.
+7. Submit the claim through the authorized expense system.
+8. Respond to clarification requests.
+9. Track the approval and reimbursement status.
+
+Follow the current policy for submission deadlines and approval requirements.
+
+### 6. Missing Receipt Procedure
+
+If a receipt is missing:
+
+1. Check whether the applicable policy permits a missing-receipt declaration.
+2. Record the transaction date.
+3. Record the merchant and amount.
+4. Explain the business purpose.
+5. Provide alternative evidence if permitted.
+6. Obtain the required approval.
+7. Retain the submission reference.
+
+Never fabricate a receipt or present an estimate as an original invoice.
+
+### 7. Expense Compliance
+
+Employees should:
+- Claim only legitimate business expenses.
+- Avoid duplicate claims.
+- Avoid claiming personal purchases as business expenses.
+- Submit accurate transaction amounts.
+- Preserve supporting documents.
+- Follow the applicable approval process.
+- Disclose exceptions.
+- Protect financial and personal information.
+
+### 8. Frequently Asked Questions
+
+**Q1. What is the maximum hotel allowance for Infosys employees?**
+
+A: This sample does not specify an official hotel allowance. Check the applicable travel policy for the destination and employment category.
+
+**Q2. How many days do employees have to submit expenses?**
+
+A: The submission deadline is not specified in this document. Consult the applicable current policy.
+
+**Q3. Can employees claim meal expenses?**
+
+A: Reimbursement depends on the applicable policy, expense category, and required approvals.
+
+**Q4. What happens if an employee loses a receipt?**
+
+A: Follow the authorized missing-receipt process if one exists. Do not fabricate supporting documents.
+
+**Q5. Can an employee book travel before receiving approval?**
+
+A: Follow the applicable pre-approval requirements. This sample does not establish a general exception.
+
+**Q6. How can an employee check reimbursement status?**
+
+A: Use the authorized expense system and the relevant claim reference.
+
+**Q7. Are personal expenses reimbursable?**
+
+A: Personal expenses should not be represented as business expenses. Follow the applicable policy for any permitted exceptions or mixed-purpose expenses.
+
+### 9. RAG Answering Rules
+
+The RAG system must not invent:
+- Hotel limits.
+- Meal allowances.
+- Per-diem rates.
+- Airfare classes.
+- Mileage rates.
+- Submission deadlines.
+- Approval hierarchies.
+- Reimbursement timelines.
+
+When the information is unavailable, the system should explicitly state that the document does not specify the answer.
+
+### 10. Example RAG Interaction
+
+**Question:** What is the maximum hotel allowance?
+
+**Correct answer:** The available practice document does not specify an official hotel allowance. The applicable limit should be checked in the current travel policy for the employee's destination and employment category.

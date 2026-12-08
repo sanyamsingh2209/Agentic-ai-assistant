@@ -1,0 +1,63 @@
+DOCUMENT ID: INFY-PUBLIC-008
+TITLE: Infosys Public Reference Sources
+CATEGORY: Public References
+
+1. CAREERS
+
+Official Infosys Careers:
+https://www.infosys.com/careers.html
+
+Recruitment and application information:
+https://www.infosys.com/careers/apply/
+
+Job listings:
+https://career.infosys.com/joblist
+
+2. RECRUITMENT FRAUD
+
+Official recruitment fraud guidance:
+https://www.infosys.com/careers/apply/recruitment-fraud-alert.html
+
+Use this source to verify publicly stated recruitment fraud warnings.
+
+3. CORPORATE GOVERNANCE
+
+Corporate governance policies:
+https://www.infosys.com/investors/corporate-governance/policies.html
+
+Code of Conduct and Ethics:
+https://www.infosys.com/investors/corporate-governance/Documents/CodeofConduct.pdf
+
+These sources cover public governance and ethics information.
+They are not substitutes for detailed internal HR policies.
+
+4. EMPLOYEE AND ESG INFORMATION
+
+Employee-related ESG information:
+https://www.infosys.com/about/esg/reports/2025-26/social-employees.html
+
+Human rights information:
+https://www.infosys.com/about/esg/social/employee-wellbeing/human-rights.html
+
+These public sources provide high-level information, not an individual's
+leave balance, insurance coverage, or travel allowance.
+
+5. INFORMATION NOT ESTABLISHED BY THIS DATASET
+
+The following information is not verified by these practice documents:
+
+- Exact annual leave entitlement.
+- Employee-specific leave balance.
+- Medical insurance limits.
+- Dependent eligibility under a specific plan.
+- Internal onboarding forms.
+- Confidential incident reports.
+- Client-specific technical documentation.
+- Actual travel reimbursement limits.
+- Grade-based allowances.
+- Internal employee portal procedures.
+
+RAG RULE:
+If the source documents do not contain an answer, state that the
+information is unavailable. Do not invent a policy or claim that a
+sample document is an official Infosys policy.

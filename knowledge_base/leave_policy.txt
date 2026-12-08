@@ -1,0 +1,135 @@
+## Document ID: INFY-LEAVE-SAMPLE-003
+
+**Category:** Leave and Attendance  
+**Document type:** Synthetic policy example  
+**Audience:** Employees, HR assistants, and RAG testing systems  
+**Source status:** NOT AN OFFICIAL INFOSYS LEAVE POLICY
+
+### 1. Purpose
+
+This document demonstrates how a leave policy can be represented in a RAG knowledge base.
+
+All leave balances, entitlements, eligibility requirements, and approval procedures must be obtained from the applicable current official policy. No actual Infosys leave entitlement is established here.
+
+### 2. Common Types of Leave
+
+**Annual or Earned Leave**
+
+Time off that may accrue or be allocated according to the applicable employment policy.
+
+The accrual rate, annual entitlement, carry-forward rules, and encashment conditions depend on the governing policy.
+
+**Sick Leave**
+
+Time off associated with illness or medical recovery, subject to the applicable policy and law.
+
+**Casual or Personal Leave**
+
+Short periods of leave for personal matters, where this category is provided.
+
+**Public Holidays**
+
+Holidays recognized for the employee's work location.
+
+**Parental Leave**
+
+Leave associated with childbirth, adoption, or parental responsibilities, according to applicable law and policy.
+
+**Bereavement Leave**
+
+Leave that may be available following the death of a family member, depending on the applicable policy.
+
+**Unpaid Leave**
+
+Approved time away from work that is not paid, where permitted.
+
+These are general categories. Availability and naming may differ between jurisdictions and employment arrangements.
+
+### 3. Leave Application Procedure
+
+A typical leave-request process may include:
+
+1. Check the applicable policy and available leave balance.
+2. Select the requested leave category.
+3. Enter the requested start and end dates.
+4. Add any required information.
+5. Submit the request through the authorized HR system.
+6. Notify the appropriate manager according to the actual process.
+7. Wait for the required approval.
+8. Retain the approval confirmation.
+
+For unexpected illness, employees should follow the applicable absence-reporting procedure and notify the relevant person as soon as reasonably possible.
+
+### 4. Leave Approval
+
+Depending on the applicable process, an approver may consider:
+- Staffing requirements.
+- Project commitments.
+- The requested dates.
+- Leave availability.
+- Applicable policy requirements.
+- Relevant legal entitlements.
+
+This sample does not specify an actual Infosys approval hierarchy.
+
+### 5. Leave Cancellation or Modification
+
+If an employee needs to change approved leave dates, a typical process is to:
+
+1. Open the relevant request in the authorized system.
+2. Request a change or cancellation.
+3. Notify the appropriate approver.
+4. Wait for confirmation.
+5. Check the updated leave record.
+
+Employees should not assume a change is approved until the applicable process confirms it.
+
+### 6. Frequently Asked Questions
+
+**Q1. How many annual leave days do Infosys employees receive?**
+
+A: This sample does not specify an official entitlement. The applicable policy may depend on the employing entity, country, employment category, and current rules.
+
+**Q2. Can unused leave be carried forward?**
+
+A: Carry-forward rules must be checked in the applicable current policy.
+
+**Q3. Can unused leave be converted into money?**
+
+A: Leave encashment depends on the applicable policy and legal requirements. This document does not establish eligibility or amounts.
+
+**Q4. How do I apply for sick leave?**
+
+A: Follow the absence-reporting and leave-request procedure that applies to your employment.
+
+**Q5. Who approves leave requests?**
+
+A: Follow the approval workflow specified by the applicable HR system or official policy.
+
+**Q6. What should I do if a leave request is rejected?**
+
+A: Review the explanation, discuss alternatives with the appropriate person, and use the official HR escalation process if necessary.
+
+**Q7. Is medical documentation always required for sick leave?**
+
+A: Requirements vary. Follow the applicable policy and provide documentation only through authorized channels when required.
+
+**Q8. Can an employee take leave during a notice period?**
+
+A: The answer depends on the applicable employment terms, leave rules, and approvals. This sample does not establish a universal rule.
+
+### 7. RAG System Instructions
+
+When answering questions using this document:
+- Do not invent the number of leave days.
+- Do not invent carry-forward limits.
+- Do not invent encashment rates.
+- Do not assume all employees have the same entitlements.
+- Clearly identify missing information.
+- Direct users to the applicable current official policy for authoritative answers.
+
+### 8. Example of a Correct RAG Answer
+
+**Question:** How many annual leave days do Infosys employees get?
+
+**Answer:** The available practice document does not specify the official Infosys annual leave entitlement. The applicable entitlement should be verified using the current leave policy for the employee's country and employment category.

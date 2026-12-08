@@ -1,0 +1,119 @@
+## Document ID: INFY-HR-002
+
+**Category:** Human Resources  
+**Document type:** Illustrative onboarding guide  
+**Audience:** Candidates and employees  
+**Source status:** Sample document, not an official Infosys checklist
+
+### 1. Purpose
+
+This document describes common employment documents and onboarding procedures. The actual requirements depend on the employee's country, employment category, position, and instructions from authorized HR personnel.
+
+### 2. Documents That May Be Requested
+
+**A. Identity documents**
+- Government-issued identity proof.
+- Documents establishing work authorization, where applicable.
+- Other identity verification documents specified by HR.
+
+**B. Educational documents**
+- Degree certificates.
+- Diploma certificates.
+- Academic transcripts.
+- Marksheets.
+- Professional certifications, where relevant.
+
+**C. Employment documents**
+- Previous employment details.
+- Experience certificates, where requested.
+- Relieving letters, where requested.
+- Employment dates and job titles.
+- Other supporting documents required for verification.
+
+**D. Candidate information**
+- Updated resume.
+- Current contact information.
+- Address details, where required.
+- Accurate employment and education history.
+
+**E. Payroll and tax documents**
+- Documents required by the applicable country's payroll system.
+- Tax declarations or forms, where applicable.
+- Bank account details submitted through an authorized secure process.
+
+**F. Other documents**
+- Signed offer or employment documents.
+- Benefits enrollment forms, where applicable.
+- Policy acknowledgments.
+- Role-specific licenses or certifications.
+
+This is an illustrative list, not a definitive Infosys onboarding checklist.
+
+### 3. Onboarding Workflow
+
+A typical onboarding process may include:
+
+1. Receive official joining instructions.
+2. Review the list of required documents.
+3. Collect the requested documents.
+4. Check that names and dates are consistent.
+5. Submit documents through the authorized system.
+6. Complete any required verification.
+7. Review and acknowledge applicable policies.
+8. Follow instructions for orientation and joining.
+
+### 4. Updating Employee Information
+
+A general employee-information update workflow may involve:
+
+1. Accessing the authorized HR self-service system.
+2. Selecting the relevant profile or information section.
+3. Updating the permitted information.
+4. Providing supporting evidence if required.
+5. Reviewing the changes.
+6. Submitting the request.
+7. Recording the request or reference number.
+8. Following up if the request is rejected or delayed.
+
+The actual portal and procedure must be confirmed through authorized company instructions.
+
+### 5. Document Security
+
+Employees and candidates should:
+- Submit documents only through authorized channels.
+- Avoid sharing passwords or one-time passcodes.
+- Protect personal and financial information.
+- Avoid sending sensitive documents to unverified contacts.
+- Provide accurate information.
+- Never alter official certificates or employment records.
+- Keep submission confirmations where appropriate.
+
+### 6. Frequently Asked Questions
+
+**Q1. Which documents are required for joining?**
+
+A: Requirements vary by role and location. Follow the official joining checklist issued for your employment.
+
+**Q2. What if I cannot provide an experience certificate?**
+
+A: Contact the authorized HR representative and ask whether alternative evidence is acceptable.
+
+**Q3. What if my name differs between two documents?**
+
+A: Inform HR and ask about the correction or supporting-document procedure. Do not alter official documents yourself.
+
+**Q4. Can I submit my documents through WhatsApp?**
+
+A: Do not assume that WhatsApp is an authorized channel for sensitive employment documents. Use the verified submission method specified by the company.
+
+**Q5. What if I discover an error in my onboarding information?**
+
+A: Notify the authorized HR team and follow the documented correction procedure.
+
+**Q6. Where can I find official HR forms?**
+
+A: Follow the instructions provided by the authorized HR team or employee portal. This sample document does not identify an internal Infosys portal or provide actual internal forms.
+
+### 7. Limitations
+
+This document does not establish actual Infosys document-retention periods, internal form names, employee portal URLs, or mandatory requirements for a particular position.

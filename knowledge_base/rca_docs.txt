@@ -1,0 +1,217 @@
+## Document ID: INFY-RCA-GUIDE-005
+
+**Category:** Incident Management  
+**Document type:** Synthetic technical training material  
+**Source status:** Generic example, not an actual Infosys incident report
+
+### 1. What Is RCA?
+
+RCA stands for Root Cause Analysis.
+
+It is a structured process for investigating an incident, determining why it occurred, identifying contributing factors, and defining actions to reduce the likelihood of recurrence.
+
+An RCA should be supported by evidence rather than assumptions.
+
+### 2. Objectives of RCA
+
+The objectives include:
+- Understanding the incident.
+- Identifying the underlying technical or process failure.
+- Measuring the impact.
+- Establishing an accurate timeline.
+- Identifying contributing factors.
+- Defining corrective actions.
+- Preventing recurrence.
+- Improving monitoring and operational practices.
+
+### 3. Main Sections of an RCA Document
+
+**A. Incident Summary**
+
+Briefly describe what happened.
+
+**B. Incident Details**
+
+Include the incident identifier, affected service, severity, start time, recovery time, and relevant environment.
+
+**C. Business Impact**
+
+Describe the impact on users, transactions, services, and business operations.
+
+**D. Timeline**
+
+Record important events in chronological order, including timestamps and time zones.
+
+**E. Detection Method**
+
+Explain how the incident was detected, such as through an alert, customer report, monitoring dashboard, or support ticket.
+
+**F. Technical Investigation**
+
+Summarize the logs, metrics, traces, tests, and other evidence reviewed.
+
+**G. Root Cause**
+
+Explain the underlying mechanism that caused the incident.
+
+**H. Contributing Factors**
+
+Describe additional conditions that made the incident more likely or increased its impact.
+
+**I. Resolution**
+
+Explain how service was restored.
+
+**J. Corrective Actions**
+
+List actions that address the identified cause.
+
+**K. Preventive Actions**
+
+List improvements intended to reduce the chance or impact of future incidents.
+
+**L. Action Owners**
+
+Assign each action to a responsible role or team and establish a target completion date.
+
+**M. Lessons Learned**
+
+Document improvements to systems, monitoring, testing, or processes.
+
+### 4. Example RCA: API Failure
+
+**Incident ID:** RCA-EXAMPLE-001  
+**Service:** Order Status API  
+**Environment:** Production, fictional example  
+**Incident:** Intermittent HTTP 500 responses  
+**Start time:** 10:02 UTC  
+**Recovery time:** 10:31 UTC
+
+*All incident details below are fictional.*
+
+#### Incident Summary
+
+Users experienced intermittent failures when requesting order status. Monitoring detected an increase in HTTP 500 responses.
+
+#### Impact
+
+Some requests failed during the incident period. The exact number of affected users and requests would need to be established using production metrics.
+
+#### Timeline
+
+- 10:02 UTC: An error-rate alert was triggered.
+- 10:05 UTC: The on-call engineer acknowledged the alert.
+- 10:09 UTC: Investigation identified database connection-pool exhaustion.
+- 10:16 UTC: The team identified a recently deployed code path as a possible source of connection leakage.
+- 10:23 UTC: A rollback was initiated.
+- 10:31 UTC: Error rates returned to normal.
+
+#### Root Cause
+
+The fictional investigation found that a code path did not release a database connection when an exception occurred.
+
+Under increased request volume, connections accumulated until the connection pool was exhausted. Requests requiring database access then began failing.
+
+#### Contributing Factors
+
+1. Tests did not adequately exercise the exception path.
+2. Connection-pool utilization was not included in the primary service alerting dashboard.
+3. Load testing did not reproduce the failure at the expected concurrency level.
+
+#### Corrective Actions
+
+1. Fix connection lifecycle handling.
+2. Add regression tests for exception scenarios.
+3. Add monitoring and alerts for connection-pool saturation.
+4. Extend load tests to cover failure and retry paths.
+5. Review the deployment verification checklist.
+
+#### Verification
+
+After implementing the changes, the team should run relevant tests, monitor connection utilization, and verify that the incident does not recur under representative load.
+
+### 5. Five Whys Analysis
+
+The Five Whys technique repeatedly asks why a problem occurred to identify underlying causes.
+
+**Problem:** The API returned HTTP 500 errors.
+
+**Why 1:** Why did the requests fail?
+
+Because the database connection pool was exhausted.
+
+**Why 2:** Why was the connection pool exhausted?
+
+Because connections were not released on one exception path.
+
+**Why 3:** Why was the exception path not detected before deployment?
+
+Because the tests did not adequately exercise that failure scenario.
+
+**Why 4:** Why was the problem not detected immediately through monitoring?
+
+Because the relevant connection-pool saturation metric was not part of the primary alerting configuration.
+
+**Why 5:** Why was the monitoring and testing gap present?
+
+The fictional service reliability checklist did not require sufficient resource-leak testing or connection-pool alerting.
+
+**Conclusion:** Improve resource lifecycle handling, test coverage, monitoring, and deployment checks.
+
+The Five Whys chain is a hypothesis that must be validated with evidence.
+
+### 6. Corrective Action Tracking
+
+A useful action tracker contains:
+
+| Action ID | Action | Owner | Priority | Status |
+|---|---|---|---|---|
+| RCA-A01 | Fix connection lifecycle handling | Application team | High | Open |
+| RCA-A02 | Add exception-path regression tests | QA/development team | High | Open |
+| RCA-A03 | Add connection-pool alerts | Operations team | Medium | Open |
+| RCA-A04 | Expand load-test scenarios | Performance team | Medium | Open |
+
+These are fictional assignments and priorities.
+
+### 7. RCA Best Practices
+
+- Use factual, evidence-based language.
+- Distinguish confirmed causes from hypotheses.
+- Avoid blaming individuals.
+- Document relevant timestamps.
+- Quantify the impact where data permits.
+- Assign an owner to each action.
+- Establish measurable completion criteria.
+- Verify whether corrective actions work.
+- Track preventive actions to completion.
+
+### 8. Frequently Asked Questions
+
+**Q1. What is the difference between root cause and contributing factor?**
+
+A: The root cause explains the underlying mechanism that produced the incident. Contributing factors are additional conditions that increased the likelihood or severity of the incident.
+
+**Q2. Why is a timeline important in RCA?**
+
+A: A timeline helps investigators correlate events, identify changes, and understand the sequence leading to the incident.
+
+**Q3. What is the purpose of Five Whys?**
+
+A: It helps explore underlying causes rather than stopping at the immediate symptom. Each proposed explanation should be checked against evidence.
+
+**Q4. What is the difference between corrective and preventive actions?**
+
+A: Corrective actions address the identified problem. Preventive actions strengthen systems, controls, testing, or monitoring to reduce recurrence risk.
+
+**Q5. Should an RCA identify the person responsible for a mistake?**
+
+A: The focus should be on understanding the technical, organizational, and process conditions that contributed to the incident, rather than assigning blame.
+
+### 9. RAG Testing Questions
+
+- What sections should an RCA contain?
+- What caused the fictional API failure?
+- What were the contributing factors?
+- Which actions address the root cause?
+- Why should the Five Whys analysis be validated?
+- What is the purpose of an incident timeline?

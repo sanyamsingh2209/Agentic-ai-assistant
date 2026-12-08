@@ -1,0 +1,172 @@
+## Document ID: INFY-HIRING-001
+
+**Category:** Recruitment and Hiring  
+**Document type:** General guidance and training material  
+**Audience:** Job applicants and candidates  
+**Source status:** Not an official Infosys recruitment manual
+
+### 1. Purpose
+
+This document explains common recruitment stages, candidate preparation, interview procedures, and recruitment fraud prevention.
+
+The actual recruitment process depends on the position, experience level, recruitment campaign, and country.
+
+### 2. Typical Hiring Process
+
+**Stage 1: Job Search**
+
+Candidates can explore available positions on the official Infosys Careers website:
+
+https://www.infosys.com/careers.html
+
+Read the job description carefully. Check the required qualifications, skills, experience, location, and other eligibility requirements.
+
+**Stage 2: Application Submission**
+
+Candidates submit their applications through the recruitment channel specified in the job listing.
+
+Information may include:
+- Name and contact details.
+- Educational qualifications.
+- Employment history.
+- Technical skills.
+- Resume or CV.
+- Relevant certifications.
+
+Candidates should ensure that all information is accurate.
+
+**Stage 3: Initial Screening**
+
+Recruiters may review:
+- Educational qualifications.
+- Relevant experience.
+- Technical skills.
+- Communication skills.
+- Resume details.
+- Eligibility for the position.
+
+Meeting the listed qualifications does not guarantee selection.
+
+**Stage 4: Assessment**
+
+Depending on the position, candidates may be asked to complete one or more assessments.
+
+Examples include:
+- Aptitude tests.
+- Logical reasoning tests.
+- Verbal ability tests.
+- Programming assessments.
+- Technical examinations.
+- Role-specific practical exercises.
+
+Not every position uses the same assessments.
+
+**Stage 5: Technical Interview**
+
+For technical positions, interviewers may evaluate:
+- Programming fundamentals.
+- Data structures and algorithms.
+- Object-oriented programming.
+- Database concepts and SQL.
+- Operating systems.
+- Networking fundamentals.
+- Software development practices.
+- Projects and practical experience.
+- Problem-solving ability.
+
+The topics depend on the job requirements.
+
+**Stage 6: Managerial or HR Interview**
+
+Some recruitment processes include additional interviews covering:
+- Communication skills.
+- Teamwork.
+- Problem-solving.
+- Previous work experience.
+- Career goals.
+- Availability and joining date.
+- Role expectations.
+
+**Stage 7: Selection and Offer**
+
+Successful candidates may receive an offer through the official recruitment process.
+
+Candidates should carefully review the offer details and verify the authenticity of the communication.
+
+**Stage 8: Background Verification**
+
+Depending on the position and applicable requirements, employment and educational information may be verified.
+
+Candidates should provide accurate information and submit requested documents through authorized channels.
+
+**Stage 9: Onboarding**
+
+Selected candidates receive instructions regarding joining formalities, documents, orientation, and other applicable requirements.
+
+### 3. Candidate Preparation Checklist
+
+Before an interview, candidates should:
+1. Read the job description.
+2. Review their resume.
+3. Prepare to explain their projects.
+4. Revise relevant technical fundamentals.
+5. Practice problem-solving questions.
+6. Prepare examples of teamwork and challenges.
+7. Ensure educational and employment details are accurate.
+8. Confirm interview timing and instructions through the official channel.
+
+### 4. Recruitment Fraud Prevention
+
+Candidates should be cautious of suspicious recruitment messages.
+
+Warning signs include:
+- Requests for recruitment fees or security deposits.
+- Requests to pay money to guarantee selection.
+- Unverified job offers.
+- Suspicious links or attachments.
+- Requests for passwords or one-time passcodes.
+- Pressure to provide sensitive financial information.
+
+Infosys publishes recruitment fraud guidance here:
+
+https://www.infosys.com/careers/apply/recruitment-fraud-alert.html
+
+Candidates should verify vacancies and recruitment communications through official channels.
+
+### 5. Frequently Asked Questions
+
+**Q1. What are the stages of the Infosys hiring process?**
+
+A: Common recruitment stages can include application, screening, assessments, interviews, selection, verification, and onboarding. The exact process varies by position.
+
+**Q2. Does every candidate have to take an aptitude test?**
+
+A: Not necessarily. Assessments depend on the role and recruitment process.
+
+**Q3. Which programming languages should I prepare?**
+
+A: Review the languages and technical skills listed in the job description.
+
+**Q4. Is clearing an assessment a guarantee of selection?**
+
+A: No. The final decision may depend on additional assessments, interviews, eligibility, and other requirements.
+
+**Q5. How can I verify a job offer?**
+
+A: Use official Infosys recruitment channels and consult the company's recruitment fraud guidance.
+
+**Q6. Does Infosys charge candidates recruitment fees?**
+
+A: Infosys's public recruitment fraud guidance states that candidates are not charged recruitment fees or security deposits. Verify suspicious requests through official channels.
+
+### 6. Limitations
+
+This document does not provide:
+- Current recruitment cutoffs.
+- Guaranteed interview questions.
+- Exact assessment patterns for every position.
+- Individual application status.
+- Guaranteed selection criteria.
+- Internal recruiter contact details.
+
+For these questions, consult the relevant official job listing or authorized recruiter.

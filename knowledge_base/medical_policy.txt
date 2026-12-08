@@ -1,0 +1,130 @@
+## Document ID: INFY-MEDICAL-SAMPLE-004
+
+**Category:** Medical Benefits  
+**Document type:** Synthetic training document  
+**Source status:** NOT AN OFFICIAL INFOSYS MEDICAL POLICY
+
+### 1. Purpose
+
+This document provides a generic example of how medical-benefit and insurance information can be organized for a RAG application.
+
+Actual coverage depends on the applicable insurance plan, employee eligibility, location, and current policy documents.
+
+### 2. Common Medical Benefit Components
+
+A company medical-benefit plan may define:
+
+- Employee eligibility.
+- Dependent eligibility.
+- Hospitalization coverage.
+- Outpatient treatment benefits, if included.
+- Prescription medication coverage, if included.
+- Preventive healthcare benefits, if included.
+- Maternity-related benefits, if included.
+- Pre-existing condition provisions.
+- Exclusions and limitations.
+- Network hospitals.
+- Cashless treatment procedures.
+- Reimbursement procedures.
+- Claim submission deadlines.
+- Appeals and grievance procedures.
+
+This list describes possible components of a medical plan. It does not confirm that any particular benefit is available under Infosys coverage.
+
+### 3. Medical Claim Process
+
+A generic reimbursement process may involve:
+
+1. Confirm eligibility under the current plan.
+2. Check whether the treatment is covered.
+3. Review the claim documentation requirements.
+4. Obtain pre-authorization if required for planned treatment.
+5. Receive treatment from an appropriate healthcare provider.
+6. Collect itemized bills and payment receipts.
+7. Collect prescriptions and medical reports where required.
+8. Submit the claim through the authorized process.
+9. Record the claim reference number.
+10. Monitor the claim status.
+11. Respond to requests for additional information.
+12. Follow the documented appeal process if a claim is rejected.
+
+In an emergency, prioritize medical care and contact the relevant insurer or benefits administrator as soon as practical.
+
+### 4. Documents That May Be Needed
+
+Depending on the plan and claim type, the following documents may be requested:
+
+- Completed claim form.
+- Hospital bills.
+- Payment receipts.
+- Prescriptions.
+- Diagnostic reports.
+- Discharge summary.
+- Proof of eligibility.
+- Other supporting documents specified by the insurer.
+
+The actual required documents must be confirmed using the applicable policy.
+
+### 5. Claim Rejection
+
+Possible reasons for a claim being rejected by an insurer include:
+- The treatment is excluded under the policy.
+- The claimant is not eligible.
+- Required documentation is missing.
+- The claim does not satisfy the applicable policy conditions.
+- The submitted information requires clarification.
+
+These are general examples, not a list of actual Infosys insurance exclusions.
+
+If a claim is rejected, review the reason provided and follow the insurer's or administrator's appeal process.
+
+### 6. Medical Data Privacy
+
+Medical documents contain sensitive personal information.
+
+A RAG system handling medical records should:
+- Restrict access to authorized users.
+- Avoid unnecessary storage of diagnoses and reports.
+- Apply appropriate security controls.
+- Avoid exposing one employee's records to another employee.
+- Follow applicable data-retention and privacy requirements.
+- Keep medical records separate from general knowledge documents when appropriate.
+
+### 7. Frequently Asked Questions
+
+**Q1. What is the medical insurance coverage limit at Infosys?**
+
+A: This sample does not establish an official coverage limit. Consult the current applicable insurance schedule or authorized benefits administrator.
+
+**Q2. Are parents covered under the medical policy?**
+
+A: Dependent eligibility must be confirmed using the applicable insurance plan.
+
+**Q3. Which hospitals are covered?**
+
+A: The relevant insurer or benefits administrator can provide the applicable network hospital list.
+
+**Q4. How long does medical reimbursement take?**
+
+A: This document does not specify a processing time. Check the insurer's current claim-processing guidance.
+
+**Q5. How do I check a claim status?**
+
+A: Use the authorized insurer, administrator, or employee benefits process and the claim reference number.
+
+**Q6. What should I do if my claim is rejected?**
+
+A: Review the rejection reason, check the policy conditions, and follow the official appeal procedure.
+
+### 8. RAG Answering Rules
+
+Never invent:
+- Insurance coverage amounts.
+- Dependent coverage.
+- Hospital lists.
+- Claim deadlines.
+- Reimbursement periods.
+- Policy exclusions.
+- Insurer names.
+
+If the information is missing, state that it is not available in the retrieved document.
